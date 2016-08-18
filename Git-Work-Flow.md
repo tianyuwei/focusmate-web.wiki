@@ -10,14 +10,14 @@
    git checkout username/foobar-feature-01
 ```
 
-3. 在自己的特性分支上编写代码提交代码。完成一定工作量，建议将该分支Push到远端 http://git.51.nb/fc/riskcontrolcenter.git
+3. 在自己的特性分支上编写代码提交代码。完成一定工作量，建议将该分支Push到远端 https://github.com/tianyuwei/focusmate-web.git
 ```
    git push -u origin username/awesome-feature-01
 ```
 
 4. 当编码完成并且测试通过，去web上，为这个分支创建一个`Merge Request`，写一些描述，提交这个merge requst。
 
-5. 最后，可由崔老板Review你的提交，通过则合并进`master`；否则提出修改意见。在没有被合并进master分支前，你可以继续在 username/awesome-feature-01 提交并push。
+5. 最后，可由相应的Leader Review你的提交，通过则合并进`master`；否则提出修改意见。在没有被合并进master分支前，你可以继续在 username/awesome-feature-01 提交并push。
 
 #### 写在最后：
 ---
